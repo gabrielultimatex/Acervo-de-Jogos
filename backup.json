@@ -3376,6 +3376,30 @@
       "updatedAt": 1790443024242
     },
     {
+      "tagsString": "Jogo de Cartas, Ortografia",
+      "images": [],
+      "isSleeved": false,
+      "title": "Quick Stop",
+      "image": "https://storage.googleapis.com/ludopedia-capas/77907.jpg",
+      "desc": "Quickstop: O jogo de cartas dinâmico que transforma cada reunião em uma experiência inesquecível. Imagine &quot;Nomes, Coisas, Cidades&quot;, mas como você nunca viu antes: mais rápido, mais divertido e incrivelmente envolvente!\n\nRegras intuitivas: Com o Quickstop, cada jogador começa o jogo com uma mão de 5 cartas. Cada carta representa uma letra do alfabeto, e seu desafio é responder aos temas dados dizendo uma palavra que comece com a letra indicada na carta. Simples, certo?\n\nO objetivo: Quer ser o campeão do Quickstop? O objetivo é se livrar de todas as suas cartas antes dos seus oponentes.\n\nDiversão: O Quickstop promete risadas e competição amigável. Graças à sua simplicidade, é o jogo perfeito para qualquer ocasião.\n\nReúne gerações: O Quickstop é mais do que apenas um jogo de cartas; é uma ponte entre idades, uma maneira de reunir amigos, familiares e colegas, adequado para qualquer reunião, festa ou happy hour.\n\nCurto, mas intenso: com jogos que duram cerca de 15 a 30 minutos, adequados para jogadores a partir de 10 anos e de 2 a 7 participantes, o Quickstop é o companheiro de viagem que irá com você a qualquer lugar.",
+      "min": 2,
+      "max": 7,
+      "time": "5",
+      "tags": [
+        "Jogo de Cartas",
+        "Ortografia"
+      ],
+      "boxDimensions": "",
+      "lastSync": 1795954012615,
+      "rating": 0,
+      "isExpansion": false,
+      "baseGameId": null,
+      "sleeveDetail": "",
+      "updatedAt": 1795954014739,
+      "id": "g-1795954014740",
+      "status": "available"
+    },
+    {
       "id": "g-1768075796440-92",
       "title": "Renda Passiva",
       "min": 2,
@@ -8445,7 +8469,7 @@
   "adminPasswordHash": "pbkdf2-sha256$600000$d6de110d93f063508b271f4ea3057077$240df2d43e6b28ca479fbbf2cc6d6e71a251a1cf25dc6a6c1c907a2d9367b368",
   "adminPasswordUpdatedAt": 1790455439979,
   "meta": {
-    "date": "2026-11-29T12:06:47.333Z",
+    "date": "2026-11-29T12:06:59.399Z",
     "version": "11.12"
   }
 }
