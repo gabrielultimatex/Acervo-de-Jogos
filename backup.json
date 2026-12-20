@@ -2779,6 +2779,36 @@
       "sleeveDetailSource": "automatic"
     },
     {
+      "tagsString": "Expansão ou Suplemento, Jogo de Entrada, Jogo Festivo, Comunicação Limitada, Dedução, Jogo em Equipe, Pistas Direcionadas",
+      "images": [],
+      "isSleeved": false,
+      "title": "Não Pode 2",
+      "image": "https://storage.googleapis.com/ludopedia-capas/83552.jpg",
+      "desc": "Achou que já tinha dominado o desafio?\n\nEntão se prepara, porque o Não Pode 2 chegou pra deixar tudo ainda mais difícil — e muito mais engraçado!\n\nChegou o Não Pode 2, a expansão do sucesso que fez todo mundo gritar “NÃO PODE!” a cada rodada!\n\nMisture com o jogo base para criar um baralho insano ou jogue só com as novas cartas. De qualquer jeito, prepare-se para travar a língua, inventar explicações malucas e se desesperar tentando não falar... o que não pode!",
+      "min": 4,
+      "max": 8,
+      "time": "5",
+      "tags": [
+        "Expansão ou Suplemento",
+        "Jogo de Entrada",
+        "Jogo Festivo",
+        "Comunicação Limitada",
+        "Dedução",
+        "Jogo em Equipe",
+        "Pistas Direcionadas"
+      ],
+      "boxDimensions": "",
+      "sleeveDetail": "89 (45.0 mm × 68.0 mm)",
+      "sleeveDetailSource": "automatic",
+      "lastSync": 1797801872714,
+      "rating": 0,
+      "isExpansion": false,
+      "baseGameId": null,
+      "updatedAt": 1797801873865,
+      "id": "g-1797801873865",
+      "status": "available"
+    },
+    {
       "id": "g-1768075796440-70",
       "title": "Nem a Pato!",
       "min": 2,
@@ -8559,7 +8589,7 @@
   "adminPasswordHash": "pbkdf2-sha256$600000$d6de110d93f063508b271f4ea3057077$240df2d43e6b28ca479fbbf2cc6d6e71a251a1cf25dc6a6c1c907a2d9367b368",
   "adminPasswordUpdatedAt": 1790455439979,
   "meta": {
-    "date": "2026-12-20T21:24:26.662Z",
+    "date": "2026-12-20T21:24:38.797Z",
     "version": "11.12"
   }
 }
