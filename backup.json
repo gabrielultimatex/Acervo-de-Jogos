@@ -2809,6 +2809,37 @@
       "status": "available"
     },
     {
+      "tagsString": "Expansão ou Suplemento, Jogo de Entrada, Jogo Festivo, Comunicação Limitada, Dedução, Jogo em Equipe, Pistas Direcionadas",
+      "images": [],
+      "isSleeved": false,
+      "title": "Não Pode Nostalgia 80 e 90",
+      "image": "https://storage.googleapis.com/ludopedia-capas/86466.jpg",
+      "desc": "O Não Pode – Nostalgia 80 &amp; 90 chega recheada de referências que todo mundo conhece, mas não pode falar. São 89 cartas novas inspiradas em TV, música, objetos e costumes que marcaram época. Em cada rodada, o desafio é fazer o time adivinhar a palavra-chave sem usar as palavras proibidas.\n\nMisture com o jogo base ou jogue só essa expansão para uma partida 100% retrô. Prepare-se para rir, travar a língua e ouvir: “era só falar isso!”",
+      "min": 4,
+      "max": 8,
+      "time": "5",
+      "tags": [
+        "Expansão ou Suplemento",
+        "Jogo de Entrada",
+        "Jogo Festivo",
+        "Comunicação Limitada",
+        "Dedução",
+        "Jogo em Equipe",
+        "Pistas Direcionadas"
+      ],
+      "boxDimensions": "",
+      "lastSync": 1797801918632,
+      "manualLink": "https://ludopedia.com.br/jogo/nao-pode-nostalgia-80-e-90",
+      "sleeveDetail": "89 (45.0 mm × 68.0 mm)",
+      "sleeveDetailSource": "automatic",
+      "rating": 0,
+      "isExpansion": false,
+      "baseGameId": null,
+      "updatedAt": 1797801919821,
+      "id": "g-1797801919822",
+      "status": "available"
+    },
+    {
       "id": "g-1768075796440-70",
       "title": "Nem a Pato!",
       "min": 2,
@@ -8589,7 +8620,7 @@
   "adminPasswordHash": "pbkdf2-sha256$600000$d6de110d93f063508b271f4ea3057077$240df2d43e6b28ca479fbbf2cc6d6e71a251a1cf25dc6a6c1c907a2d9367b368",
   "adminPasswordUpdatedAt": 1790455439979,
   "meta": {
-    "date": "2026-12-20T21:24:38.797Z",
+    "date": "2026-12-20T21:25:24.633Z",
     "version": "11.12"
   }
 }
