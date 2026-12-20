@@ -2196,6 +2196,36 @@
       "updatedAt": 1790443024242
     },
     {
+      "tagsString": "Expansão ou Suplemento, Jogo de Entrada, Jogo Festivo, Trivia, Cantar, Dedução, Jogo em Equipe",
+      "images": [],
+      "isSleeved": false,
+      "title": "LaLaLa: Expansão Sertanejo",
+      "image": "https://storage.googleapis.com/ludopedia-capas/84329.jpg",
+      "desc": "Um jogador canta a música apenas com “lalala” e o time tenta reconhecer a canção.\nSe não acertar, o ponto pode ser roubado pelo outro time.",
+      "min": 4,
+      "max": 99,
+      "time": "5",
+      "tags": [
+        "Expansão ou Suplemento",
+        "Jogo de Entrada",
+        "Jogo Festivo",
+        "Trivia",
+        "Cantar",
+        "Dedução",
+        "Jogo em Equipe"
+      ],
+      "boxDimensions": "",
+      "lastSync": 1797801823359,
+      "manualLink": "https://ludopedia.com.br/jogo/lalala-expansao-sertanejo",
+      "rating": 0,
+      "isExpansion": false,
+      "baseGameId": null,
+      "sleeveDetail": "",
+      "updatedAt": 1797801824599,
+      "id": "g-1797801824600",
+      "status": "available"
+    },
+    {
       "id": "g-1768075796440-60",
       "title": "Love Letter (2ª Edição)",
       "min": 2,
@@ -8471,7 +8501,7 @@
   "adminPasswordHash": "pbkdf2-sha256$600000$d6de110d93f063508b271f4ea3057077$240df2d43e6b28ca479fbbf2cc6d6e71a251a1cf25dc6a6c1c907a2d9367b368",
   "adminPasswordUpdatedAt": 1790455439979,
   "meta": {
-    "date": "2026-11-29T12:07:43.194Z",
+    "date": "2026-12-20T21:23:49.129Z",
     "version": "11.12"
   }
 }
