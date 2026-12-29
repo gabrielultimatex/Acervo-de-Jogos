@@ -406,9 +406,9 @@
         "Construção de Redes e Rotas"
       ],
       "image": "https://storage.googleapis.com/ludopedia-capas/15400.jpg",
-      "status": "available",
-      "borrower": "",
-      "loanId": null,
+      "status": "loaned",
+      "borrower": "Julliana (Ju)",
+      "loanId": "loan-1798586246218-0",
       "manualLink": "",
       "lastSync": 1790525007424,
       "tagsString": "Cooperativo, Colocação de Peças, Construção de Redes e Rotas, Jogo de Cartas, Jogo de Entrada, Jogo Festivo, Quebra-Cabeça",
@@ -417,11 +417,12 @@
       "baseGameId": null,
       "currentPrice": "60",
       "sleeveDetail": "70 (45.0 mm × 90.0 mm)",
-      "loanDate": null,
-      "loanDueDate": null,
+      "loanDate": "29/12/2026",
+      "loanDueDate": "01/01/2027",
       "shelfOrder": 11,
-      "updatedAt": 1790443024242,
-      "sleeveDetailSource": "automatic"
+      "updatedAt": 1798586246218,
+      "sleeveDetailSource": "automatic",
+      "borrowerId": "1768118464076"
     },
     {
       "id": "g-1768075796440-10",
@@ -859,9 +860,9 @@
         "Jogo Festivo"
       ],
       "image": "https://storage.googleapis.com/ludopedia-capas/64473.jpg",
-      "status": "available",
-      "borrower": "",
-      "loanId": null,
+      "status": "loaned",
+      "borrower": "Julliana (Ju)",
+      "loanId": "loan-1798586246218-1",
       "manualLink": "",
       "lastSync": 1790525012622,
       "tagsString": "Jogo Festivo",
@@ -871,7 +872,10 @@
       "currentPrice": "180",
       "sleeveDetail": "",
       "shelfOrder": 25,
-      "updatedAt": 1790443024242
+      "updatedAt": 1798586246218,
+      "borrowerId": "1768118464076",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "01/01/2027"
     },
     {
       "tagsString": "Dedução, Posicionamento Secreto, Reconhecimento de Padrões, Tempo Real, Pistas Direcionadas, Comunicação Limitada, Pontuar e Reiniciar, Jogo de Entrada, Jogo Festivo",
@@ -2835,9 +2839,14 @@
       "rating": 0,
       "isExpansion": false,
       "baseGameId": null,
-      "updatedAt": 1797801919821,
+      "updatedAt": 1798586246218,
       "id": "g-1797801919822",
-      "status": "available"
+      "status": "loaned",
+      "borrower": "Julliana (Ju)",
+      "borrowerId": "1768118464076",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "01/01/2027",
+      "loanId": "loan-1798586246218-2"
     },
     {
       "id": "g-1768075796440-70",
@@ -6643,6 +6652,45 @@
       "status": "completed",
       "image": "https://storage.googleapis.com/ludopedia-capas/21701_t.jpg",
       "updatedAt": 1784516422569
+    },
+    {
+      "id": "loan-1798586246218-0",
+      "gameTitle": "Bandido",
+      "gameId": "g-1768075796440-9",
+      "borrower": "Julliana (Ju)",
+      "borrowerId": "1768118464076",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "01/01/2027",
+      "returnDate": "-",
+      "status": "active",
+      "image": "https://storage.googleapis.com/ludopedia-capas/15400.jpg",
+      "updatedAt": 1798586246218
+    },
+    {
+      "id": "loan-1798586246218-1",
+      "gameTitle": "Conectados",
+      "gameId": "g-1768075796440-26",
+      "borrower": "Julliana (Ju)",
+      "borrowerId": "1768118464076",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "01/01/2027",
+      "returnDate": "-",
+      "status": "active",
+      "image": "https://storage.googleapis.com/ludopedia-capas/64473.jpg",
+      "updatedAt": 1798586246218
+    },
+    {
+      "id": "loan-1798586246218-2",
+      "gameTitle": "Não Pode Nostalgia 80 e 90",
+      "gameId": "g-1797801919822",
+      "borrower": "Julliana (Ju)",
+      "borrowerId": "1768118464076",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "01/01/2027",
+      "returnDate": "-",
+      "status": "active",
+      "image": "https://storage.googleapis.com/ludopedia-capas/86466.jpg",
+      "updatedAt": 1798586246218
     }
   ],
   "people": [
@@ -8620,7 +8668,7 @@
   "adminPasswordHash": "pbkdf2-sha256$600000$d6de110d93f063508b271f4ea3057077$240df2d43e6b28ca479fbbf2cc6d6e71a251a1cf25dc6a6c1c907a2d9367b368",
   "adminPasswordUpdatedAt": 1790455439979,
   "meta": {
-    "date": "2026-12-20T21:25:24.633Z",
+    "date": "2026-12-29T23:17:30.910Z",
     "version": "11.12"
   }
 }
