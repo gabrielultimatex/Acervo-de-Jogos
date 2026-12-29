@@ -778,15 +778,20 @@
       ],
       "lastSync": 1790525011440,
       "id": "g-1768113549417",
-      "status": "available",
+      "status": "loaned",
       "rating": 0,
       "isExpansion": false,
       "baseGameId": null,
       "currentPrice": "180",
       "sleeveDetail": "200 (43.5 mm × 67.5 mm)",
       "shelfOrder": 22,
-      "updatedAt": 1790443024242,
-      "sleeveDetailSource": "automatic"
+      "updatedAt": 1798586342591,
+      "sleeveDetailSource": "automatic",
+      "borrower": "Estefani (Teté)",
+      "borrowerId": "1768078525108",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
+      "loanId": "loan-1798586342591-0"
     },
     {
       "id": "g-1768075796440-24",
@@ -2543,11 +2548,16 @@
       "baseGameId": null,
       "sleeveDetail": "359 (63.5 mm × 88.0 mm)",
       "id": "g-1768580067767",
-      "status": "available",
+      "status": "loaned",
       "currentPrice": "180",
       "shelfOrder": 75,
-      "updatedAt": 1790443024242,
-      "sleeveDetailSource": "automatic"
+      "updatedAt": 1798586342591,
+      "sleeveDetailSource": "automatic",
+      "borrower": "Estefani (Teté)",
+      "borrowerId": "1768078525108",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
+      "loanId": "loan-1798586342591-1"
     },
     {
       "id": "g-1768075796440-65",
@@ -2765,9 +2775,9 @@
         "Pistas Direcionadas"
       ],
       "image": "https://storage.googleapis.com/ludopedia-capas/80004.jpg",
-      "status": "available",
-      "borrower": "",
-      "loanId": null,
+      "status": "loaned",
+      "borrower": "Estefani (Teté)",
+      "loanId": "loan-1798586342591-2",
       "manualLink": "",
       "lastSync": 1790525037973,
       "tagsString": "Comunicação Limitada, Dedução, Jogo em Equipe, Pistas Direcionadas, Jogo de Entrada, Jogo Festivo",
@@ -2776,11 +2786,12 @@
       "baseGameId": null,
       "currentPrice": "100",
       "sleeveDetail": "178 (45.0 mm × 68.0 mm)",
-      "loanDate": null,
-      "loanDueDate": null,
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
       "shelfOrder": 82,
-      "updatedAt": 1790443024242,
-      "sleeveDetailSource": "automatic"
+      "updatedAt": 1798586342591,
+      "sleeveDetailSource": "automatic",
+      "borrowerId": "1768078525108"
     },
     {
       "tagsString": "Expansão ou Suplemento, Jogo de Entrada, Jogo Festivo, Comunicação Limitada, Dedução, Jogo em Equipe, Pistas Direcionadas",
@@ -3081,9 +3092,9 @@
         "Jogo de Entrada"
       ],
       "image": "https://storage.googleapis.com/ludopedia-capas/681_t.jpg",
-      "status": "available",
-      "borrower": "",
-      "loanId": null,
+      "status": "loaned",
+      "borrower": "Estefani (Teté)",
+      "loanId": "loan-1798586342591-3",
       "manualLink": "https://ludopedia.com.br/jogo/6-nimmt-25-jahre",
       "lastSync": 1768423818012,
       "tagsString": "Seleção de Ação Simultânea, Gerenciamento de Mãos, Pontuar e Reiniciar, Jogo de Cartas, Jogo de Entrada",
@@ -3092,10 +3103,11 @@
       "baseGameId": null,
       "currentPrice": "150",
       "sleeveDetail": "",
-      "loanDate": null,
-      "loanDueDate": null,
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
       "shelfOrder": 90,
-      "updatedAt": 1790443024242
+      "updatedAt": 1798586342591,
+      "borrowerId": "1768078525108"
     },
     {
       "id": "g-1768075796440-76",
@@ -4009,9 +4021,9 @@
         "Corrida"
       ],
       "image": "https://storage.googleapis.com/ludopedia-capas/21701.jpg",
-      "status": "available",
-      "borrower": "",
-      "loanId": null,
+      "status": "loaned",
+      "borrower": "Estefani (Teté)",
+      "loanId": "loan-1798586342591-4",
       "manualLink": "https://ludopedia.com.br/jogo/wavelength",
       "lastSync": 1790525381621,
       "tagsString": "Jogo em Equipe, Pistas Direcionadas, Corrida, Jogo Festivo",
@@ -4020,10 +4032,10 @@
       "baseGameId": null,
       "currentPrice": "250",
       "sleeveDetail": "126 (45.0 mm × 68.0 mm)",
-      "loanDate": null,
-      "loanDueDate": null,
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
       "borrowerId": "1768078525108",
-      "updatedAt": 1790443024242,
+      "updatedAt": 1798586342591,
       "shelfOrder": 121,
       "sleeveDetailSource": "automatic"
     },
@@ -4244,9 +4256,9 @@
         "Tempo Real"
       ],
       "image": "https://storage.googleapis.com/ludopedia-capas/32311.jpg",
-      "status": "available",
-      "borrower": "",
-      "loanId": null,
+      "status": "loaned",
+      "borrower": "Estefani (Teté)",
+      "loanId": "loan-1798586342591-5",
       "manualLink": "https://ludopedia.com.br/jogo/taco-hat-cake-gift-pizza",
       "lastSync": 1790525384347,
       "tagsString": "Party Game, Reconhecimento de Padrões, Tempo Real, Jogo de Cartas, Jogo Festivo",
@@ -4256,8 +4268,11 @@
       "currentPrice": "60",
       "sleeveDetail": "64 (63.5 mm × 88.0 mm)",
       "shelfOrder": 129,
-      "updatedAt": 1790443024242,
-      "sleeveDetailSource": "automatic"
+      "updatedAt": 1798586342591,
+      "sleeveDetailSource": "automatic",
+      "borrowerId": "1768078525108",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026"
     },
     {
       "id": "g-1768075796440-115",
@@ -5253,14 +5268,15 @@
       "baseGameId": null,
       "sleeveDetail": "64 (61.0 mm × 112.0 mm)",
       "id": "g-1768838255237",
-      "status": "available",
-      "borrower": "",
-      "loanDate": null,
-      "loanDueDate": null,
-      "loanId": null,
+      "status": "loaned",
+      "borrower": "Estefani (Teté)",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
+      "loanId": "loan-1798586342591-6",
       "shelfOrder": 161,
-      "updatedAt": 1790443024242,
-      "sleeveDetailSource": "automatic"
+      "updatedAt": 1798586342591,
+      "sleeveDetailSource": "automatic",
+      "borrowerId": "1768078525108"
     },
     {
       "tagsString": "Cooperativo",
@@ -6691,6 +6707,97 @@
       "status": "active",
       "image": "https://storage.googleapis.com/ludopedia-capas/86466.jpg",
       "updatedAt": 1798586246218
+    },
+    {
+      "id": "loan-1798586342591-0",
+      "gameTitle": "Código Secreto",
+      "gameId": "g-1768113549417",
+      "borrower": "Estefani (Teté)",
+      "borrowerId": "1768078525108",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
+      "returnDate": "-",
+      "status": "active",
+      "image": "https://storage.googleapis.com/ludopedia-capas/8147.jpg",
+      "updatedAt": 1798586342591
+    },
+    {
+      "id": "loan-1798586342591-1",
+      "gameTitle": "Medium",
+      "gameId": "g-1768580067767",
+      "borrower": "Estefani (Teté)",
+      "borrowerId": "1768078525108",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
+      "returnDate": "-",
+      "status": "active",
+      "image": "https://storage.googleapis.com/ludopedia-capas/22709.jpg",
+      "updatedAt": 1798586342591
+    },
+    {
+      "id": "loan-1798586342591-2",
+      "gameTitle": "Não Pode",
+      "gameId": "g-1768075796440-72",
+      "borrower": "Estefani (Teté)",
+      "borrowerId": "1768078525108",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
+      "returnDate": "-",
+      "status": "active",
+      "image": "https://storage.googleapis.com/ludopedia-capas/80004.jpg",
+      "updatedAt": 1798586342591
+    },
+    {
+      "id": "loan-1798586342591-3",
+      "gameTitle": "Pega em 6!",
+      "gameId": "g-1768075796440-79",
+      "borrower": "Estefani (Teté)",
+      "borrowerId": "1768078525108",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
+      "returnDate": "-",
+      "status": "active",
+      "image": "https://storage.googleapis.com/ludopedia-capas/681_t.jpg",
+      "updatedAt": 1798586342591
+    },
+    {
+      "id": "loan-1798586342591-4",
+      "gameTitle": "Sintonia",
+      "gameId": "g-1768075796440-106",
+      "borrower": "Estefani (Teté)",
+      "borrowerId": "1768078525108",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
+      "returnDate": "-",
+      "status": "active",
+      "image": "https://storage.googleapis.com/ludopedia-capas/21701.jpg",
+      "updatedAt": 1798586342591
+    },
+    {
+      "id": "loan-1798586342591-5",
+      "gameTitle": "Taco Chapéu Bolo Presente Pizza (Família Taco Gato)",
+      "gameId": "g-1768075796440-114",
+      "borrower": "Estefani (Teté)",
+      "borrowerId": "1768078525108",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
+      "returnDate": "-",
+      "status": "active",
+      "image": "https://storage.googleapis.com/ludopedia-capas/32311.jpg",
+      "updatedAt": 1798586342591
+    },
+    {
+      "id": "loan-1798586342591-6",
+      "gameTitle": "Vudú (Segunda Edição)",
+      "gameId": "g-1768838255237",
+      "borrower": "Estefani (Teté)",
+      "borrowerId": "1768078525108",
+      "loanDate": "29/12/2026",
+      "loanDueDate": "23/12/2026",
+      "returnDate": "-",
+      "status": "active",
+      "image": "https://storage.googleapis.com/ludopedia-capas/57076.jpg",
+      "updatedAt": 1798586342591
     }
   ],
   "people": [
@@ -8668,7 +8775,7 @@
   "adminPasswordHash": "pbkdf2-sha256$600000$d6de110d93f063508b271f4ea3057077$240df2d43e6b28ca479fbbf2cc6d6e71a251a1cf25dc6a6c1c907a2d9367b368",
   "adminPasswordUpdatedAt": 1790455439979,
   "meta": {
-    "date": "2026-12-29T23:17:30.910Z",
+    "date": "2026-12-29T23:19:07.249Z",
     "version": "11.12"
   }
 }
